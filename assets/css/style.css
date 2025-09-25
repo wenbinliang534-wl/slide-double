@@ -1,0 +1,101 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: 'Open Sans', sans-serif;
+    height: 100vh;
+    overflow: hidden;
+}
+.slider-container{
+    position: relative;
+    overflow: hidden;
+    width: 100vw;
+    height: 100vh;
+}
+.slider{
+    position: absolute;
+    top: 0;
+    height: 100vh;
+    width: 35%;
+    transition: transform 0.5s ease-in-out;
+}
+.left-slide{
+    left: 0;
+}
+.right-slide{
+    left: 35%;
+    width: 65%;
+}
+.slide{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.slide h1, .slide p{
+    margin: 0;
+    text-align: center;
+}
+.slide h1{
+    font-size: 2rem;
+    color: #fff;
+}
+.slide p{
+    font-size: 1.2rem;
+    color: #fff;
+    margin-top: 10px;
+}
+.image-container img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+button{
+    background-color: #fff;
+    border: none;
+    color: #aaa;
+    cursor: pointer;
+    font-size: 24px;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+button:hover{
+    color: #222;
+}
+button:focus{
+    outline: none;
+}
+.action-butons button{
+    position: absolute;
+    z-index: 100;
+}
+.down-button{
+    left: 35%;
+    top: 50%;
+    transform: translateX(-100%);
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+.up-button{
+    left: 35%;
+    top: 50%;
+    transform: translateY(-100%);
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+.action-butons i{
+    font-size: 24px;
+    color: #aaa;
+}
+.action-butons i:hover{
+    color: #222;
+}
